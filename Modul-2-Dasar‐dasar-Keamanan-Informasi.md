@@ -1,5 +1,3 @@
-# Dasar-dasar Keamanan Informasi
-
 ## A. Terminologi
 - **Vulnerability (Kerentanan):** Kelemahan dalam sistem yang dapat dieksploitasi oleh penyerang.
 - **Threat (Ancaman):** Potensi kejadian yang dapat membahayakan sistem atau data.
