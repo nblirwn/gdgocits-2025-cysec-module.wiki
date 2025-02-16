@@ -1,5 +1,5 @@
 # A. Definisi Cyber Security
-![cyber](https://dicoding-assets.sgp1.cdn.digitaloceanspaces.com/blog/wp-content/uploads/2023/05/Digitalhealth.org_.jpeg)
+<img src="https://dicoding-assets.sgp1.cdn.digitaloceanspaces.com/blog/wp-content/uploads/2023/05/Digitalhealth.org_.jpeg" width="500">
 Keamanan siber (cyber security) adalah praktik melindungi perangkat digital, jaringan, dan data sensitif dari ancaman siber seperti peretasan, malware, dan serangan phishing. Ini melibatkan berbagai strategi, teknologi, dan praktik terbaik yang dirancang untuk mengamankan komputer, jaringan, dan data dari serangan siber.
 
 ## Jenis-jenis Cyber Security
