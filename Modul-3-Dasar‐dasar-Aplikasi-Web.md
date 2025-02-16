@@ -1,4 +1,4 @@
-# 📌 Dasar-dasar Aplikasi Web  
+# Dasar-dasar Aplikasi Web  
 
 Aplikasi web adalah program yang berjalan di browser dan mengandalkan komunikasi antara client (pengguna) dan server (penyedia layanan). Dalam materi ini, kita akan membahas konsep dasar seperti **arsitektur aplikasi web** dan **teknologi web umum**.  
 
@@ -20,7 +20,7 @@ Saat membuka **Instagram**, tampilan profil dan feed adalah **frontend**, sedang
 ### **Client-Server Model**  
 Model ini menjelaskan bagaimana data dikirim dan diterima antara **client (browser)** dan **server (backend)**.  
 
-🔗 **Alur sederhana:**  
+**Alur sederhana:**  
 1. Pengguna mengetik URL di browser (client).  
 2. Browser mengirim permintaan ke server melalui **HTTP/HTTPS**.  
 3. Server memproses permintaan dan mengirim respons berupa **HTML, JSON, atau data lain**.  
@@ -98,7 +98,7 @@ app.listen(port, () => {
 ### **Database: Penyimpanan Data**  
 Aplikasi web memerlukan database untuk menyimpan data pengguna, postingan, transaksi, dll.  
 
-📌 **Jenis-jenis database:**  
+**Jenis-jenis database:**  
 | Jenis Database | Contoh |
 |---------------|--------|
 | 📊 **Relasional (SQL)** | MySQL, PostgreSQL, SQLite |
@@ -117,7 +117,7 @@ INSERT INTO users (username, email, password) VALUES
 ('gdgocits', 'gdgoc@example.com', 'password123');
 ```
 
-**Contoh Query NoSQL (MongoDB):**  
+🔹 **Contoh Query NoSQL (MongoDB):**  
 ```json
 {
     "username": "gdgocits",
