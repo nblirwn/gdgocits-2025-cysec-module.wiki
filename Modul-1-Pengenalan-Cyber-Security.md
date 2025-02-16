@@ -57,24 +57,6 @@ Melindungi perangkat yang terhubung ke internet, seperti gadget rumah pintar dan
 - **Pembaruan firmware dan perangkat lunak secara berkala**
 - **Segmentasi jaringan untuk membatasi akses**
 
-## Mengapa Cyber Security Penting?
-Cyber Security sangat penting karena berbagai organisasi seperti pemerintah, perusahaan, dan institusi medis menyimpan dan mengelola data sensitif dalam jumlah besar. Kebocoran informasi ini dapat menimbulkan konsekuensi serius.
-
-### Ancaman Siber yang Semakin Meningkat
-Peretas terus mencari celah keamanan dalam sistem, jaringan, dan perangkat pribadi. Teknik yang digunakan meliputi:
-- **Email phishing**
-- **Serangan ransomware**
-- **Manipulasi sosial (social engineering)**
-
-Kemajuan teknologi, termasuk kecerdasan buatan (AI), semakin memperkuat ancaman siber dan menuntut langkah-langkah keamanan yang lebih ketat.
-
-### Dampak Serangan Siber
-Serangan siber dapat menyebabkan dampak serius bagi individu dan bisnis, termasuk:
-- **Kehilangan finansial akibat pencurian data atau penipuan**
-- **Kehancuran reputasi perusahaan akibat kebocoran data**
-- **Gangguan operasional akibat serangan DDoS atau ransomware**
-- **Pencurian identitas dan kebocoran data pribadi**
-
 # B. CIA Triad
 Ketika membahas keamanan jaringan, model **CIA Triad** adalah salah satu model terpenting yang dirancang untuk membimbing kebijakan keamanan informasi dalam suatu organisasi.
 CIA adalah singkatan dari:
