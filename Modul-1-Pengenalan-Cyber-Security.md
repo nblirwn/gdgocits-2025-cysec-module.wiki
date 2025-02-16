@@ -4,38 +4,13 @@ Keamanan siber (cyber security) adalah praktik melindungi perangkat digital, jar
 
 ## Jenis-jenis Cyber Security
 
-### 1. Keamanan Jaringan (Network Security)
-Melindungi jaringan dari akses tidak sah dan serangan siber.
-- Firewall, IDS, VPN, segmentasi jaringan
-- Hindari Wi-Fi publik untuk mencegah pencurian data
-
-### 2. Keamanan Aplikasi (Application Security)
-Mencegah eksploitasi perangkat lunak.
-- Pengkodean aman, update berkala, firewall aplikasi
-- Unduh aplikasi hanya dari sumber resmi
-
-### 3. Keamanan Informasi (Information Security)
-Melindungi data dari akses dan modifikasi tidak sah.
-- Enkripsi, kontrol akses, pencegahan kehilangan data (DLP)
-- Edukasi pengguna sangat penting
-
-### 4. Keamanan Cloud (Cloud Security)
-Mengamankan data dan aplikasi di layanan cloud.
-- Otentikasi kuat, enkripsi data, audit keamanan
-
-### 5. Keamanan Endpoint (Endpoint Security)
-Mengamankan perangkat seperti laptop dan IoT.
-- Antivirus, IPS, enkripsi perangkat
-- Pastikan selalu update patch keamanan
-
-### 6. Keamanan Operasional (Operational Security)
-Melindungi data dari ancaman internal dan kesalahan manusia.
-- Kontrol akses, manajemen risiko, pelatihan keamanan
-
-### 7. Keamanan IoT (IoT Security)
-Melindungi perangkat terhubung internet.
-- Otentikasi perangkat, enkripsi, update firmware
-- Segmentasi jaringan untuk membatasi akses
+1. Keamanan Jaringan (Network Security)
+2. Keamanan Aplikasi (Application Security)
+3. Keamanan Informasi (Information Security)
+4. Keamanan Cloud (Cloud Security)
+5. Keamanan Endpoint (Endpoint Security)
+6. Keamanan Operasional (Operational Security)
+7. Keamanan IoT (IoT Security)
 
 # B. CIA Triad
 Ketika membahas keamanan jaringan, model **CIA Triad** adalah salah satu model terpenting yang dirancang untuk membimbing kebijakan keamanan informasi dalam suatu organisasi.
@@ -150,8 +125,6 @@ Metode pencegahan:
   - Menyerang sistem pengendali industri
   - Merusak sentrifugal pengayaan uranium
   - Diduga hasil operasi intelijen AS dan Israel
-
----
 
 ## 2. WannaCry Ransomware (2017)
 
