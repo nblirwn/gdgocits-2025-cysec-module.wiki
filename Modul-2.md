@@ -12,7 +12,7 @@
 ## B. Model Keamanan Informasi
 
 ### Model CIA (Confidentiality, Integrity, Availability)
-![cia](https://lh3.googleusercontent.com/-hXch6qkEjkg/YETF3m8AhQI/AAAAAAAACoE/QlzUza5wfhIizCrIS_xWh5JIrNnwWU8PwCLcBGAsYHQ/w1200-h630-p-k-no-nu/image.png)
+![cia](https://student-activity.binus.ac.id/csc/wp-content/uploads/sites/37/2022/08/CIA-TRIAD.png)
 - **Confidentiality (Kerahasiaan):** Melindungi informasi dari akses yang tidak sah.
 - **Integrity (Integritas):** Menjamin bahwa data tidak diubah tanpa izin.
 - **Availability (Ketersediaan):** Memastikan sistem dan data selalu tersedia bagi pengguna yang sah.
