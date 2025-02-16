@@ -19,14 +19,16 @@ CIA adalah singkatan dari:
 - **Confidentiality (Kerahasiaan)**
 - **Integrity (Integritas)**
 - **Availability (Ketersediaan)**
-![cia](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231627/384.png)
+<img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231627/384.png" width="300">
+
 ## 1. Confidentiality (Kerahasiaan)
 Kerahasiaan berarti hanya individu atau sistem yang berwenang yang dapat melihat informasi sensitif atau rahasia. Data yang dikirim melalui jaringan tidak boleh diakses oleh individu yang tidak berwenang. Penyerang mungkin mencoba menangkap data menggunakan berbagai alat yang tersedia di internet untuk mendapatkan akses ke informasi Anda.
 
 Cara utama untuk menghindari ini adalah dengan menggunakan teknik enkripsi untuk melindungi data Anda. Dengan demikian, meskipun penyerang mendapatkan akses ke data Anda, mereka tidak dapat mendekripsinya. Beberapa standar enkripsi yang umum digunakan adalah **AES (Advanced Encryption Standard)** dan **DES (Data Encryption Standard)**.
 
 Cara lain untuk melindungi data adalah dengan menggunakan **VPN (Virtual Private Network)** yang membantu data bergerak dengan aman melalui jaringan.
-![1](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231631/559.png)
+<img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231631/559.png" width="300">
+
 ## 2. Integrity (Integritas)
 Integritas memastikan bahwa data tidak diubah atau dimanipulasi. Korupsi data adalah bentuk kegagalan dalam menjaga integritas data. Untuk memeriksa apakah data telah dimodifikasi atau tidak, kita menggunakan fungsi hash.
 
@@ -37,7 +39,8 @@ Sebagai contoh, jika **Host A** ingin mengirim data ke **Host B**, maka:
 2. Nilai hash **H1** dilampirkan ke data yang dikirim.
 3. Saat **Host B** menerima data, ia menjalankan fungsi hash yang sama dan menghasilkan nilai hash **H2**.
 4. Jika **H1 = H2**, maka integritas data tetap terjaga dan kontennya tidak dimodifikasi.
-![2](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231634/646.png)
+<img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231634/646.png" width="300">
+
 ## 3. Availability (Ketersediaan)
 Ketersediaan berarti bahwa jaringan harus selalu tersedia bagi penggunanya. Ini berlaku baik untuk sistem maupun data. Untuk memastikan ketersediaan, administrator jaringan harus:
 
@@ -47,7 +50,7 @@ Ketersediaan berarti bahwa jaringan harus selalu tersedia bagi penggunanya. Ini 
 - Mencegah kemacetan dalam jaringan (network bottleneck).
 
 Serangan seperti **DoS (Denial-of-Service)** atau **DDoS (Distributed Denial-of-Service)** dapat membuat jaringan tidak tersedia karena sumber daya jaringan terkuras habis. Dampak dari serangan ini dapat sangat merugikan perusahaan dan pengguna yang mengandalkan jaringan sebagai alat bisnis. Oleh karena itu, tindakan pencegahan harus dilakukan untuk menghindari serangan ini.
-![3](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231629/454.png)
+<img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210623231629/454.png" width="300">
 
 
 # C. Ancaman & Serangan Siber Utama
