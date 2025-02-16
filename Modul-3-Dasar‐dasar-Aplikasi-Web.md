@@ -78,7 +78,7 @@ Backend bertugas memproses permintaan dari frontend dan mengelola data. Beberapa
 | 🟢 **Node.js (JavaScript)** | Express.js, NestJS |
 | 💎 **Ruby** | Ruby on Rails |
 
-**Contoh sederhana API backend dengan **Node.js + Express**:  
+🔹 **Contoh sederhana API backend dengan **Node.js + Express**:  
 ```javascript
 const express = require('express');
 const app = express();
@@ -104,7 +104,7 @@ Aplikasi web memerlukan database untuk menyimpan data pengguna, postingan, trans
 | 📊 **Relasional (SQL)** | MySQL, PostgreSQL, SQLite |
 | 📂 **Non-Relasional (NoSQL)** | MongoDB, Firebase, Redis |
 
-**Contoh Query SQL (MySQL/PostgreSQL):**  
+🔹 **Contoh Query SQL (MySQL/PostgreSQL):**  
 ```sql
 CREATE TABLE users (
     id INT PRIMARY KEY AUTO_INCREMENT,
@@ -114,14 +114,14 @@ CREATE TABLE users (
 );
 
 INSERT INTO users (username, email, password) VALUES
-('sylviafebrianti', 'sylvia@example.com', 'password123');
+('gdgocits', 'gdgoc@example.com', 'password123');
 ```
 
 **Contoh Query NoSQL (MongoDB):**  
 ```json
 {
-    "username": "sylviafebrianti",
-    "email": "sylvia@example.com",
+    "username": "gdgocits",
+    "email": "gdgoc@example.com",
     "password": "password123"
 }
 ```
