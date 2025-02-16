@@ -4,7 +4,7 @@ Keamanan siber (cyber security) adalah praktik melindungi perangkat digital, jar
 
 **Jenis-Jenis Keamanan Siber**
 1. Keamanan Jaringan (Network Security)
-   Berfokus pada perlindungan jaringan komputer dari akses tidak sah dan ancaman berbasis jaringan. Teknologi yang digunakan termasuk firewall, sistem deteksi intrusi (IDS), VPN, dan segmentasi jaringan.
+Berfokus pada perlindungan jaringan komputer dari akses tidak sah dan ancaman berbasis jaringan. Teknologi yang digunakan termasuk firewall, sistem deteksi intrusi (IDS), VPN, dan segmentasi jaringan.
 
 2. Keamanan Aplikasi (Application Security)
    Menjaga keamanan perangkat lunak dari kerentanan yang dapat dimanfaatkan oleh penyerang. Ini melibatkan praktik pengkodean yang aman, pembaruan perangkat lunak secara berkala, dan firewall aplikasi.
