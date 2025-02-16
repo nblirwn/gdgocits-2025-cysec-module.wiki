@@ -3,59 +3,39 @@
 Keamanan siber (cyber security) adalah praktik melindungi perangkat digital, jaringan, dan data sensitif dari ancaman siber seperti peretasan, malware, dan serangan phishing. Ini melibatkan berbagai strategi, teknologi, dan praktik terbaik yang dirancang untuk mengamankan komputer, jaringan, dan data dari serangan siber.
 
 ## Jenis-jenis Cyber Security
-Cyber Security terdiri dari beberapa kategori utama:
 
 ### 1. Keamanan Jaringan (Network Security)
-Melindungi jaringan komputer dari akses tidak sah, pelanggaran data, dan ancaman berbasis jaringan. Teknologi yang digunakan meliputi:
-- **Firewall**
-- **Sistem deteksi intrusi (IDS)**
-- **Virtual Private Network (VPN)**
-- **Segmentasi jaringan**
-
-Hindari menggunakan jaringan Wi-Fi gratis di tempat umum karena dapat dimanfaatkan oleh pihak ketiga untuk melacak aktivitas Anda dan mencuri informasi sensitif.
+Melindungi jaringan dari akses tidak sah dan serangan siber.
+- Firewall, IDS, VPN, segmentasi jaringan
+- Hindari Wi-Fi publik untuk mencegah pencurian data
 
 ### 2. Keamanan Aplikasi (Application Security)
-Menjaga keamanan perangkat lunak dan mencegah eksploitasi kerentanan oleh peretas. Melibatkan:
-- **Praktik pengkodean aman**
-- **Pembaruan perangkat lunak secara berkala**
-- **Firewall aplikasi**
+Mencegah eksploitasi perangkat lunak.
+- Pengkodean aman, update berkala, firewall aplikasi
+- Unduh aplikasi hanya dari sumber resmi
 
-Pastikan hanya mengunduh aplikasi dari platform resmi seperti Google Play Store dan hindari menginstal file APK dari sumber tidak terpercaya.
-
-### 3. Keamanan Informasi atau Data (Information Security)
-Melindungi informasi sensitif dari akses, perubahan, atau penghancuran yang tidak sah. Metode yang digunakan meliputi:
-- **Enkripsi data**
-- **Kontrol akses**
-- **Pencegahan kehilangan data (DLP)**
-
-Edukasi pengguna tentang risiko keamanan dan praktik terbaik sangat penting untuk menjaga keamanan informasi.
+### 3. Keamanan Informasi (Information Security)
+Melindungi data dari akses dan modifikasi tidak sah.
+- Enkripsi, kontrol akses, pencegahan kehilangan data (DLP)
+- Edukasi pengguna sangat penting
 
 ### 4. Keamanan Cloud (Cloud Security)
-Melindungi data, aplikasi, dan infrastruktur yang disimpan di layanan cloud. Menggunakan teknologi seperti:
-- **Otentikasi pengguna yang kuat**
-- **Enkripsi data dalam penyimpanan dan transmisi**
-- **Audit dan kepatuhan keamanan cloud**
+Mengamankan data dan aplikasi di layanan cloud.
+- Otentikasi kuat, enkripsi data, audit keamanan
 
 ### 5. Keamanan Endpoint (Endpoint Security)
-Mengamankan perangkat individu seperti laptop, smartphone, dan perangkat IoT dari serangan siber. Melibatkan:
-- **Perangkat lunak antivirus dan anti-malware**
-- **Sistem pencegahan intrusi (IPS)**
-- **Enkripsi perangkat**
-
-Pastikan perangkat selalu diperbarui dengan patch keamanan terbaru untuk mengurangi risiko serangan.
+Mengamankan perangkat seperti laptop dan IoT.
+- Antivirus, IPS, enkripsi perangkat
+- Pastikan selalu update patch keamanan
 
 ### 6. Keamanan Operasional (Operational Security)
-Melindungi data dari ancaman internal dan kesalahan manusia dalam suatu organisasi. Ini mencakup:
-- **Kontrol akses berbasis peran**
-- **Manajemen risiko**
-- **Pelatihan keamanan bagi karyawan**
-- **Pemantauan aktivitas mencurigakan**
+Melindungi data dari ancaman internal dan kesalahan manusia.
+- Kontrol akses, manajemen risiko, pelatihan keamanan
 
-### 7. Keamanan Internet of Things (IoT Security)
-Melindungi perangkat yang terhubung ke internet, seperti gadget rumah pintar dan sensor industri, dari ancaman siber. Teknik yang digunakan:
-- **Otentikasi perangkat dan enkripsi data**
-- **Pembaruan firmware dan perangkat lunak secara berkala**
-- **Segmentasi jaringan untuk membatasi akses**
+### 7. Keamanan IoT (IoT Security)
+Melindungi perangkat terhubung internet.
+- Otentikasi perangkat, enkripsi, update firmware
+- Segmentasi jaringan untuk membatasi akses
 
 # B. CIA Triad
 Ketika membahas keamanan jaringan, model **CIA Triad** adalah salah satu model terpenting yang dirancang untuk membimbing kebijakan keamanan informasi dalam suatu organisasi.
@@ -158,4 +138,31 @@ Metode pencegahan:
 - **User and Entity Behavior Analytics (UEBA)** (mendeteksi aktivitas mencurigakan)
 - **Privilege Access Management (PAM)** (membatasi akses ke data sensitif)
 - **Arsitektur Zero-Trust** (memastikan verifikasi terus-menerus)
+
+# Studi Kasus Serangan Siber Terkenal
+
+## 1. Stuxnet (2010)
+
+**Senjata siber pertama yang dirancang untuk merusak infrastruktur fisik**
+
+- **Target:** Fasilitas nuklir Iran
+- **Karakteristik:**
+  - Menyerang sistem pengendali industri
+  - Merusak sentrifugal pengayaan uranium
+  - Diduga hasil operasi intelijen AS dan Israel
+
+---
+
+## 2. WannaCry Ransomware (2017)
+
+**Serangan ransomware global terbesar dalam sejarah**
+
+- **Statistik:**
+  - Menginfeksi 200.000 komputer di 150 negara
+  - Kerugian global mencapai 4 miliar dolar
+
+- **Karakteristik:**
+  - Mengeksploitasi kerentanan sistem Windows
+  - Mengganggu sistem kesehatan global
+  - Dituduhkan dilakukan oleh Korea Utara
 
