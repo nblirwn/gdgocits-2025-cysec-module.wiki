@@ -1,21 +1,35 @@
 # Pengenalan Cyber Security
 
 ## A. Definisi Cyber Security
-Cyber security berasal dari dua kata dalam bahasa Inggris yakni cyber yang artinya dunia maya (internet) dan [security](https://www.djkn.kemenkeu.go.id/kanwil-sulseltrabar/baca-artikel/14190/Tantangan-Cyber-Security-di-Era-Reavolusi-Industri-40.html) yang artinya keamanan. Secara istilah, cyber security merupakan bentuk perlindungan terhadap sistem yang terhubung ke internet. Ini termasuk perangkat keras, perangkat lunak hingga data yang kamu miliki.
+Keamanan siber adalah teknik untuk melindungi sistem, perangkat digital, jaringan, dan semua data yang tersimpan di dalamnya dari serangan siber. Dengan memahami serangan siber dan keamanan siber, kita dapat melindungi diri dari berbagai ancaman seperti phishing dan serangan DDoS.
 
-Praktik cyber security dilakukan tidak hanya oleh individu, tapi juga oleh perusahaan dan instansi. Langkah ini akan membantu melindungi pusat data dan sistem komputerisasi lainnya dari akses yang tidak sah.
+### Jenis-Jenis Keamanan Siber
+1. Keamanan Jaringan (Melindungi Jaringan dari Akses Tidak Sah)
+Menjaga jaringan komputer dari akses tidak sah, kebocoran data, dan ancaman lainnya menggunakan teknologi seperti firewall, sistem deteksi intrusi (IDS), VPN, dan segmentasi jaringan.
+⚠ Hindari menggunakan Wi-Fi gratis di tempat umum seperti kafe atau mal karena dapat membuat data Anda rentan terhadap penyadapan. Jika Anda melakukan transaksi keuangan, akun bank Anda bisa saja dikosongkan oleh pihak ketiga yang melacak perangkat Anda!
 
-Strategi keamanan siber yang mumpuni bisa memberikan perlindungan keamanan yang baik terhadap serangan yang dirancang untuk mengakses, mengubah, menghapus atau memeras sistem dan data sensitif dari pengguna. Keamanan cyber juga berperan dalam mencegah serangan yang bertujuan untuk mengganggu atau bahkan menghentikan operasi sistem maupun perangkat.
+2. Keamanan Aplikasi (Menjaga Keamanan Perangkat Lunak & Aplikasi)
+Menangani keamanan dalam pengembangan perangkat lunak untuk mencegah celah keamanan yang bisa dieksploitasi oleh peretas. Ini mencakup praktik pengkodean aman, pembaruan perangkat lunak secara rutin, dan firewall aplikasi.
+⚠ Unduh aplikasi hanya dari sumber terpercaya! Banyak aplikasi pihak ketiga yang tampak aman, tetapi sebenarnya mencuri informasi pengguna dan membagikannya kepada pihak lain.
 
-Berdasarkan jenisnya, ia bisa dibagi ke dalam beberapa kategori umum yakni:
+3. Keamanan Data (Melindungi Informasi Sensitif)
+Memastikan bahwa data tetap aman dari akses, modifikasi, atau penghapusan yang tidak sah dengan menggunakan enkripsi, kontrol akses, klasifikasi data, dan pencegahan kehilangan data (DLP).
+🔒 Enkripsi mengubah data menjadi format yang tidak dapat dibaca (ciphertext) untuk melindungi dari akses ilegal.
 
-* Keamanan jaringan.
-Ini merupakan praktik pengamanan jaringan dari penyusup, baik penyerang yang memang sengaja menargetkan sistem tersebut maupun pihak yang mencari peluang.
-* Keamanan aplikasi.
-Keamanan aplikasi berfokus untuk menjaga perangkat lunak atau software agar bebas dari ancaman. Kerentanan pada software dan aplikasi harus diatasi sejak tahap desain dan pengembangan, jauh sebelum program tersebut digunakan. Hal ini penting untuk mencegah kerugian yang lebih besar di kemudian hari.Keamanan informasi dibutuhkan untuk melindungi integritas dan privasi data, baik dalam proses penyimpanan maupun saat transit.
-* Keamanan operasional.
-Keamanan operasional mencakup proses dan keputusan untuk menangani dan melindungi aset data. Izin yang dimiliki oleh pengguna saat mengakses jaringan dan prosedur yang menentukan bagaimana dan di mana data dapat disimpan atau dibagikan, semua berada dalam ruang lingkup keamanan operasional.
-* Mitigasi.
-Proses mitigasi penting untuk kelangsungan bisnis. Ini menentukan bagaimana langkah sebuah perusahaan atau organisasi dalam merespons insiden dunia maya atau peristiwa lain yang menyebabkan hilangnya data atau terganggunya kegiatan operasional. Kebijakan pemulihan menentukan bagaimana perusahaan memulihkan kegiatan operasional dan semua informasinya seperti semula, sebelum serangan terjadi.
-* Edukasi terhadap end-user.
-Keamanan data juga bisa terganggu karena faktor yang paling tidak terduga: manusia alias pengguna. Siapa pun dapat dengan tidak sengaja memasukkan virus ke dalam sistem karena gagal mengikuti praktik keamanan yang baik. Oleh karena itu, pengguna juga harus diberikan edukasi terkait cara menghapus atau mengabaikan lampiran email yang mencurigakan, tidak menyambungkan USB drive yang tidak dikenal, mengganti password secara berkala dan edukasi penting lainnya yang akan mendukung keamanan di organisasi/perusahaan.
+4. Keamanan Cloud (Melindungi Penyimpanan & Aplikasi di Cloud)
+Keamanan cloud mencakup perlindungan data, aplikasi, dan infrastruktur yang di-hosting di platform cloud seperti AWS, Azure, dan Google Cloud.
+✅ Gunakan otentikasi multi-faktor (MFA) dan enkripsi data untuk mencegah akses tidak sah ke akun cloud Anda.
+
+5. Keamanan Endpoint (Melindungi Perangkat Seperti Laptop & Ponsel)
+Mengamankan perangkat pengguna seperti komputer, ponsel pintar, dan perangkat IoT dari malware dan serangan lainnya dengan menggunakan antivirus, sistem pencegahan intrusi (IPS), enkripsi perangkat, dan pembaruan perangkat lunak secara berkala.
+⚠ Selalu perbarui perangkat lunak dan gunakan firewall untuk menyaring lalu lintas berbahaya!
+
+6. Keamanan Operasional (Mengelola Protokol Keamanan Internal)
+Berfokus pada kebijakan dan prosedur dalam suatu organisasi untuk melindungi data sensitif dari ancaman internal dan kesalahan manusia. Ini mencakup kontrol akses, manajemen risiko, pelatihan karyawan, serta pemantauan & respons insiden.
+✅ Pelatihan karyawan sangat penting! Banyak pelanggaran keamanan terjadi karena kelalaian manusia, seperti penggunaan kata sandi yang lemah atau membuka email phishing.
+
+7. Keamanan Internet of Things (IoT) (Melindungi Perangkat Pintar & Terhubung ke Internet)
+Melindungi perangkat IoT seperti gadget rumah pintar, sensor industri, peralatan medis, dan teknologi wearable dari ancaman siber dengan otentikasi perangkat, enkripsi, pembaruan firmware, serta segmentasi jaringan.
+⚠ Pastikan perangkat IoT Anda selalu diperbarui dan gunakan kata sandi yang kuat untuk mencegah akses tidak sah!
+
+
