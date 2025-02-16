@@ -1,25 +1,21 @@
 # Pengenalan Cyber Security
 
 ## A. Definisi Cyber Security
-Keamanan siber (cyber security) adalah praktik melindungi sistem, jaringan, program, perangkat dan data dari serangan digital, kerusakan, atau akses yang tidak sah. Ini mencakup serangkaian teknologi, proses, dan praktik yang dirancang untuk melindungi aset digital organisasi dan individu.
-Komponen Utama Cyber Security:
-* Keamanan Jaringan
-* Keamanan Aplikasi
-* Keamanan Informasi
-* Keamanan Operasional
-* Disaster Recovery dan Business Continuity
-* Keamanan Cloud
-* Pendidikan Pengguna Akhir
+Cyber security berasal dari dua kata dalam bahasa Inggris yakni cyber yang artinya dunia maya (internet) dan [security](https://www.djkn.kemenkeu.go.id/kanwil-sulseltrabar/baca-artikel/14190/Tantangan-Cyber-Security-di-Era-Reavolusi-Industri-40.html) yang artinya keamanan. Secara istilah, cyber security merupakan bentuk perlindungan terhadap sistem yang terhubung ke internet. Ini termasuk perangkat keras, perangkat lunak hingga data yang kamu miliki.
 
-## B. CIA Triad
-CIA Triad adalah model keamanan yang dirancang untuk memandu kebijakan keamanan informasi dalam sebuah organisasi.
-<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-  <!-- Triangle -->
-  <path d="M200 50 L50 350 L350 350 Z" fill="none" stroke="#333" stroke-width="2"/>
-  <!-- Labels -->
-<text x="200" y="40" text-anchor="middle" font-family="Arial" font-size="16">Confidentiality</text>
-<text x="40" y="370" text-anchor="start" font-family="Arial" font-size="16">Integrity</text>
-<text x="340" y="370" text-anchor="end" font-family="Arial" font-size="16">Availability</text>
-  <!-- Center Text -->
-<text x="200" y="250" text-anchor="middle" font-family="Arial" font-size="20">CIA</text>
-</svg>
+Praktik cyber security dilakukan tidak hanya oleh individu, tapi juga oleh perusahaan dan instansi. Langkah ini akan membantu melindungi pusat data dan sistem komputerisasi lainnya dari akses yang tidak sah.
+
+Strategi keamanan siber yang mumpuni bisa memberikan perlindungan keamanan yang baik terhadap serangan yang dirancang untuk mengakses, mengubah, menghapus atau memeras sistem dan data sensitif dari pengguna. Keamanan cyber juga berperan dalam mencegah serangan yang bertujuan untuk mengganggu atau bahkan menghentikan operasi sistem maupun perangkat.
+
+Berdasarkan jenisnya, ia bisa dibagi ke dalam beberapa kategori umum yakni:
+
+* Keamanan jaringan.
+Ini merupakan praktik pengamanan jaringan dari penyusup, baik penyerang yang memang sengaja menargetkan sistem tersebut maupun pihak yang mencari peluang.
+* Keamanan aplikasi.
+Keamanan aplikasi berfokus untuk menjaga perangkat lunak atau software agar bebas dari ancaman. Kerentanan pada software dan aplikasi harus diatasi sejak tahap desain dan pengembangan, jauh sebelum program tersebut digunakan. Hal ini penting untuk mencegah kerugian yang lebih besar di kemudian hari.Keamanan informasi dibutuhkan untuk melindungi integritas dan privasi data, baik dalam proses penyimpanan maupun saat transit.
+* Keamanan operasional.
+Keamanan operasional mencakup proses dan keputusan untuk menangani dan melindungi aset data. Izin yang dimiliki oleh pengguna saat mengakses jaringan dan prosedur yang menentukan bagaimana dan di mana data dapat disimpan atau dibagikan, semua berada dalam ruang lingkup keamanan operasional.
+* Mitigasi.
+Proses mitigasi penting untuk kelangsungan bisnis. Ini menentukan bagaimana langkah sebuah perusahaan atau organisasi dalam merespons insiden dunia maya atau peristiwa lain yang menyebabkan hilangnya data atau terganggunya kegiatan operasional. Kebijakan pemulihan menentukan bagaimana perusahaan memulihkan kegiatan operasional dan semua informasinya seperti semula, sebelum serangan terjadi.
+* Edukasi terhadap end-user.
+Keamanan data juga bisa terganggu karena faktor yang paling tidak terduga: manusia alias pengguna. Siapa pun dapat dengan tidak sengaja memasukkan virus ke dalam sistem karena gagal mengikuti praktik keamanan yang baik. Oleh karena itu, pengguna juga harus diberikan edukasi terkait cara menghapus atau mengabaikan lampiran email yang mencurigakan, tidak menyambungkan USB drive yang tidak dikenal, mengganti password secara berkala dan edukasi penting lainnya yang akan mendukung keamanan di organisasi/perusahaan.
