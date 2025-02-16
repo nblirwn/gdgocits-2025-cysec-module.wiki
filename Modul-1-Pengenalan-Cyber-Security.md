@@ -1,10 +1,8 @@
-# Pengenalan Cyber Security
-
-## A. Definisi Cyber Security
+# A. Definisi Cyber Security
 ![cyber](https://dicoding-assets.sgp1.cdn.digitaloceanspaces.com/blog/wp-content/uploads/2023/05/Digitalhealth.org_.jpeg)
 Keamanan siber adalah teknik untuk melindungi sistem, perangkat digital, jaringan, dan semua data yang tersimpan di dalamnya dari serangan siber. Dengan memahami serangan siber dan keamanan siber, kita dapat melindungi diri dari berbagai ancaman seperti phishing dan serangan DDoS.
 
-### Jenis-Jenis Keamanan Siber
+## Jenis-Jenis Keamanan Siber
 
 ### 1. Keamanan Jaringan (Melindungi Jaringan dari Akses Tidak Sah)
 Menjaga jaringan komputer dari akses tidak sah, kebocoran data, dan ancaman lainnya menggunakan teknologi seperti:
