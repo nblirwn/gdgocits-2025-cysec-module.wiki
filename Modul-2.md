@@ -12,13 +12,15 @@
 ## B. Model Keamanan Informasi
 
 ### Model CIA (Confidentiality, Integrity, Availability)
-<img src="https://student-activity.binus.ac.id/csc/wp-content/uploads/sites/37/2022/08/CIA-TRIAD.png" width="500">
+<img src="https://student-activity.binus.ac.id/csc/wp-content/uploads/sites/37/2022/08/CIA-TRIAD.png" width="400">
+
 - **Confidentiality (Kerahasiaan):** Melindungi informasi dari akses yang tidak sah.
 - **Integrity (Integritas):** Menjamin bahwa data tidak diubah tanpa izin.
 - **Availability (Ketersediaan):** Memastikan sistem dan data selalu tersedia bagi pengguna yang sah.
 
 ### Model AAA (Authentication, Authorization, Accounting)
-![aaa](https://www.colourbox.com/preview/9284000-acronym-of-aaa-authentication-authorization-accounting.jpg)
+<img src="https://www.colourbox.com/preview/9284000-acronym-of-aaa-authentication-authorization-accounting.jpg" width="400">
+
 - **Authentication (Otentikasi):** Memverifikasi identitas pengguna sebelum memberikan akses.
 - **Authorization (Otorisasi):** Menentukan hak akses pengguna setelah otentikasi.
 - **Accounting (Akuntabilitas):** Mencatat aktivitas pengguna untuk audit dan keamanan.
