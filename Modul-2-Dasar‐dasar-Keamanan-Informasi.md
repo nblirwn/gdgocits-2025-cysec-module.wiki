@@ -1,4 +1,4 @@
-## A. Terminologi
+# A. Terminologi
 - **Vulnerability (Kerentanan):** Kelemahan dalam sistem yang dapat dieksploitasi oleh penyerang.
 - **Threat (Ancaman):** Potensi kejadian yang dapat membahayakan sistem atau data.
 - **Risk (Risiko):** Kombinasi ancaman dan kerentanan yang dapat menyebabkan dampak negatif.
@@ -7,7 +7,7 @@
 - **Mitigation (Mitigasi):** Langkah-langkah untuk mengurangi risiko serangan.
 - **Zero-Day Vulnerability:** Kerentanan yang belum diketahui oleh vendor dan dapat dieksploitasi.
 
-## B. Model Keamanan Informasi
+# B. Model Keamanan Informasi
 
 ### Model CIA (Confidentiality, Integrity, Availability)
 <img src="https://student-activity.binus.ac.id/csc/wp-content/uploads/sites/37/2022/08/CIA-TRIAD.png" width="400">
@@ -23,7 +23,7 @@
 - **Authorization (Otorisasi):** Menentukan hak akses pengguna setelah otentikasi.
 - **Accounting (Akuntabilitas):** Mencatat aktivitas pengguna untuk audit dan keamanan.
 
-## C. Protokol Keamanan
+# C. Protokol Keamanan
 ![ssltls](https://www.hostinger.co.id/tutorial/wp-content/uploads/sites/11/2021/11/Cara-kerja-SSL.png)
 ### SSL/TLS
 - **SSL (Secure Sockets Layer)** dan **TLS (Transport Layer Security)** adalah protokol enkripsi yang melindungi komunikasi data di internet.
@@ -34,7 +34,7 @@
 - **HTTPS (HTTP Secure):** Versi aman HTTP yang menggunakan TLS untuk mengenkripsi data.
 - HTTPS lebih aman karena melindungi data dari serangan Man-in-the-Middle (MITM).
 
-## D. Standar dan Kerangka Kerja Keamanan
+# D. Standar dan Kerangka Kerja Keamanan
 
 ### OWASP Top Ten
 ![owasp](https://owasp.org/www-project-top-ten/assets/images/mapping.png)
