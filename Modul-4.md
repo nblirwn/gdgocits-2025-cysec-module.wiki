@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://searchengineland.com/wp-content/seloads/2015/09/google-https1-ss-1920.jpg" />
+</p>
+
 # Pemahaman HTTP/HTTPS
 Sebelum praktek mencari kerentanan pada aplikasi web, penting untuk mengetahui protokol HTTP/HTTPS. Apa sih HTTP/HTTPS itu?
 
@@ -7,9 +11,14 @@ Singkatnya, HTTP (Hypertext Transfer Protocol) adalah protokol komunikasi yang d
 Sedangkan HTTPS (Hypertext Transfer Protocol Secure) adalah versi aman dari HTTP yang mengenkripsi data antara klien dan server menggunakan SSL/TLS. HTPS melindungi data yang dikirim dari serangan seperti man-in-the-middle (MITM) dan memastikan bahwa komunikasi antara klien dan server aman. HTTPS menggunakan port 443 secara default.
 
 ### Request dan Response
+
 ↪️ Request (Permintaan): Klien (seperti browser) mengirimkan permintaan ke server untuk mendapatkan sumber daya. Permintaan ini berisi informasi tentang tugas yang ingin dilakukan dan informasi tambahan lainnya.
 
 ↩️ Response (Respons): Server merespons permintaan dari klien dengan mengirimkan data yang diminta (seperti halaman web) atau informasi terkait status dari permintaan tersebut.
+
+<p align="center">
+  <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240529150129/HTTP-.gif" />
+</p>
 
 Contoh format HTTP request:
 ```http
