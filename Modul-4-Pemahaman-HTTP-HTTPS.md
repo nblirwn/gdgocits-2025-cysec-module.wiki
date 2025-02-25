@@ -156,23 +156,23 @@ Apa fungsi header HTTP?
 4. Mengatur pengelolaan otentikasi dan sesi.
 
 ### Jenis-jenis Header HTTP:
-#### A. Header Permintaan (Request Headers):
+#### ↪️ Header Permintaan (Request Headers):
 | Bagian | Deskripsi |
 |--------|-----------|
-| **Accept** | Menyatakan jenis media atau format yang diterima oleh klien (misalnya, Accept: text/html atau Accept: application/json). |
-| **User-Agent** | Memberikan informasi tentang perangkat atau aplikasi klien yang mengirimkan permintaan, seperti jenis browser atau sistem operasi (misalnya, User-Agent: Mozilla/5.0). |
-| **Host** | Berisi nama domain atau alamat IP server yang diminta oleh klien (misalnya, Host: its.ac.id). |
-| **Authorization** | Digunakan untuk mengirimkan informasi autentikasi seperti token atau kredensial pengguna (misalnya, Authorization: Bearer <token>). |
-| **Cookie** | Mengirimkan informasi cookie yang telah diset oleh server di sisi klien dalam permintaan HTTP selanjutnya (misalnya, Cookie: sessionID=abc123). |
-| **Content-Type** | Menyatakan jenis konten yang dikirimkan dalam tubuh permintaan, seperti Content-Type: application/json untuk data JSON atau Content-Type: multipart/form-data untuk pengiriman file. |
+| **Accept** | Menyatakan jenis media atau format yang diterima oleh klien (misalnya, `Accept: text/html` atau `Accept: application/json`). |
+| **User-Agent** | Memberikan informasi tentang perangkat atau aplikasi klien yang mengirimkan permintaan, seperti jenis browser atau sistem operasi (misalnya, `User-Agent: Mozilla/5.0`). |
+| **Host** | Berisi nama domain atau alamat IP server yang diminta oleh klien (misalnya, `Host: its.ac.id`). |
+| **Authorization** | Digunakan untuk mengirimkan informasi autentikasi seperti token atau kredensial pengguna (misalnya, `Authorization: Bearer <token>`). |
+| **Cookie** | Mengirimkan informasi cookie yang telah diset oleh server di sisi klien dalam permintaan HTTP selanjutnya (misalnya, `Cookie: sessionID=abc123`). |
+| **Content-Type** | Menyatakan jenis konten yang dikirimkan dalam tubuh permintaan, seperti `Content-Type: application/json` untuk data JSON atau `Content-Type: multipart/form-data` untuk pengiriman file. |
 | **Accept-Encoding** | Menyatakan jenis pengkodean yang dapat diterima oleh klien (misalnya, gzip dan deflate). |
 
-#### B. Header Respons (Response Headers):
+#### ↩️  Header Respons (Response Headers):
 | Bagian | Deskripsi |
 |--------|-----------|
-| **Content-Type** | Menunjukkan tipe konten yang dikirimkan oleh server dalam respons, seperti Content-Type: text/html atau Content-Type: application/json. |
-| **Content-Length** | Menyatakan panjang data yang dikirim dalam tubuh respons (misalnya, Content-Length: 1234). |
-| **Location** | Digunakan dalam pengalihan (redirect) untuk memberi tahu klien URL baru yang harus digunakan (misalnya, Location: https://its.ac.id). |
-| **Set-Cookie** | Digunakan oleh server untuk mengatur cookie di sisi klien, yang kemudian akan dikirimkan kembali dalam permintaan berikutnya (misalnya, Set-Cookie: sessionID=abc123; HttpOnly). |
-| **Cache-Control** | Mengatur cache, seperti apakah respons harus disimpan di cache atau tidak (misalnya, Cache-Control: no-cache). |
-| **WWW-Authenticate** | Menyediakan informasi tentang metode otentikasi yang diperlukan untuk mengakses sumber daya (misalnya, WWW-Authenticate: Basic realm="Secure Area"). |
+| **Content-Type** | Menunjukkan tipe konten yang dikirimkan oleh server dalam respons, seperti `Content-Type: text/html` atau `Content-Type: application/json`. |
+| **Content-Length** | Menyatakan panjang data yang dikirim dalam tubuh respons (misalnya, `Content-Length: 1234`). |
+| **Location** | Digunakan dalam pengalihan (redirect) untuk memberi tahu klien URL baru yang harus digunakan (misalnya, `Location: https://its.ac.id`). |
+| **Set-Cookie** | Digunakan oleh server untuk mengatur cookie di sisi klien, yang kemudian akan dikirimkan kembali dalam permintaan berikutnya (misalnya, `Set-Cookie: sessionID=abc123; HttpOnly`). |
+| **Cache-Control** | Mengatur cache, seperti apakah respons harus disimpan di cache atau tidak (misalnya, `Cache-Control: no-cache`). |
+| **WWW-Authenticate** | Menyediakan informasi tentang metode otentikasi yang diperlukan untuk mengakses sumber daya (misalnya, `WWW-Authenticate: Basic realm="Secure Area"`). |
