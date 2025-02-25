@@ -1,5 +1,5 @@
 # Pemahaman HTTP/HTTPS
-Sebelum praktek mencari kerentanan pada aplikasi web penting untuk mengetahui protokolnya terlebih dahulu, yaitu HTTP/HTTPS. Apa sih HTTP/HTTPS itu?
+Sebelum praktek mencari kerentanan pada aplikasi web, penting untuk mengetahui protokol HTTP/HTTPS. Apa sih HTTP/HTTPS itu?
 
 ## A. Protokol HTTP/HTTPS
 Singkatnya, HTTP (Hypertext Transfer Protocol) adalah protokol komunikasi yang digunakan untuk mentransfer data antara server dan klien. Protokol ini menggunakan model permintaan (request) dan respons (response). Secara default HTTP menggunakan port 80.
@@ -64,7 +64,7 @@ Host: its.ac.id
 HEAD / HTTP/1.1
 Host: its.ac.id
 ```
-- PATCH: Digunakan untuk melakukan modifikasi parsial pada sumber daya yang ada.
+**PATCH**: Digunakan untuk melakukan modifikasi parsial pada sumber daya yang ada.
 Misal, terdapat data seperti ini:
 ```json
 {
@@ -119,6 +119,10 @@ Secara pengertian telah dijelaskan perbedaannya, bagaimana jika secara spesifik?
 
 ✅ HTTPS (Hypertext Transfer Protocol Secure) adalah versi aman dari HTTP yang menggunakan enkripsi untuk melindungi data yang dikirimkan antara klien (misalnya browser) dan server. HTTPS mengimplementasikan protokol SSL/TLS untuk mengenkripsi data sehingga data yang ditransmisikan tetap aman dan tidak dapat dibaca oleh pihak ketiga.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/31761295-4aef-45e9-8430-802cb8bb10ac" alt="Ilustrasi HTTP vs HTTPS" />
+</p>
+
 Perbedaan spesifik:
 | Aspek | Perbedaan |
 |--------|-----------|
@@ -131,6 +135,10 @@ _Note: SSL (Secure Sockets Layer) dan TLS (Transport Layer Security) adalah dua 
 
 ## C. Header HTTP dan Cookie
 Header HTTP adalah bagian dari pesan HTTP yang berisi informasi tambahan tentang permintaan atau respons. Header ini memberikan informasi penting tentang permintaan atau respons yang sedang diproses. Header HTTP terdiri dari dua jenis utama, yaitu **Header Permintaan** (Request Headers) dan **Header Respons** (Response Headers).
+
+<p align="center">
+  <img src="https://cdn.tutsplus.com/cdn-cgi/image/width=537/net/uploads/legacy/511_http/http_diagram.png" />
+</p>
 
 Apa fungsi header HTTP?
 1. Mengirimkan informasi tentang jenis data yang dikirimkan atau diterima.
