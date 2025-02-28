@@ -63,7 +63,7 @@ Keunggulannya untuk bug hunting antara lain:
 
 ### Pengertian
 
-Kali Linux adalah distribusi Linux yang khusus dirancang untuk pengujian keamanan dan ethical hacking. Dilengkapi dengan berbagai alat untuk mengidentifikasi dan menguji kerentanannya di berbagai sistem dan aplikasi, termasuk web.
+Kali Linux adalah distribusi Linux yang khusus dirancang untuk pengujian keamanan dan ethical hacking. Dilengkapi dengan berbagai alat untuk mengidentifikasi dan menguji kerentanan di berbagai sistem dan aplikasi, termasuk web.
 
 Keunggulannya untuk web bug hunting:
 
