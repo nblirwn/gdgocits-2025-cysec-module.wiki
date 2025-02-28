@@ -61,7 +61,7 @@ Keunggulannya untuk bug hunting antara lain:
   <img src="https://github.com/user-attachments/assets/ec05c71b-507f-42d1-b6c8-1003c3442486" alt="Burp Suite" />
 </p>
 
-### Instalasi
+### Pengertian
 
 Kali Linux adalah distribusi Linux yang khusus dirancang untuk pengujian keamanan dan ethical hacking. Dilengkapi dengan berbagai alat untuk mengidentifikasi dan menguji kerentanannya di berbagai sistem dan aplikasi, termasuk web.
 
