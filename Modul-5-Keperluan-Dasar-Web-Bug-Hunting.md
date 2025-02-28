@@ -51,7 +51,7 @@ Keunggulannya untuk bug hunting antara lain:
 | **Performance** | Mengukur waktu pemuatan halaman dan identifikasi potensi masalah kecepatan. |
 | **Application** | Memeriksa cookies, penyimpanan lokal, dan cache, yang penting untuk memecahkan masalah sesi atau status aplikasi. |
 
-### How to Use?
+### Penggunaan
 1. Buka Browser, Chrome atau Firefox atau Edge
 2. Misalnya sedang mengakses https://its.ac.id, klik `F12` atau `CTRL+SHIFT+C`
 
@@ -60,6 +60,8 @@ Keunggulannya untuk bug hunting antara lain:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ec05c71b-507f-42d1-b6c8-1003c3442486" alt="Burp Suite" />
 </p>
+
+### Instalasi
 
 Kali Linux adalah distribusi Linux yang khusus dirancang untuk pengujian keamanan dan ethical hacking. Dilengkapi dengan berbagai alat untuk mengidentifikasi dan menguji kerentanannya di berbagai sistem dan aplikasi, termasuk web.
 
