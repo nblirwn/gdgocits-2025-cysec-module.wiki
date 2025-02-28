@@ -5,3 +5,5 @@
 3. [Modul 3: Dasar‐dasar Aplikasi Web](https://github.com/nblirwn/gdgocits-2025-cysec-module/wiki/Modul-3-Dasar%E2%80%90dasar-Aplikasi-Web)
 4. [Modul 4: Pemahaman HTTP HTTPS](https://github.com/nblirwn/gdgocits-2025-cysec-module/wiki/Modul-4-Pemahaman-HTTP-HTTPS)
 5. [Modul 5: Keperluan Dasar Web Bug Hunting](https://github.com/nblirwn/gdgocits-2025-cysec-module/wiki/Modul-5-Keperluan-Dasar-Web-Bug-Hunting)
+
+[Requirements Peserta Cyber Security](https://github.com/nblirwn/gdgocits-2025-cysec-module/wiki/Requirements-Peserta-Cyber-Security)
