@@ -151,7 +151,7 @@ Setiap browser memiliki cara berbeda untuk melihat kode sumber suatu halaman:
 
 ### Contoh Penggunaan View Source dalam Analisis Keamanan
 
-#### Menemukan Informasi Sensitif
+#### 🔹 Menemukan Informasi Sensitif
 ```html
 <!-- TODO: Hapus API Key sebelum deploy -->
 <script>
