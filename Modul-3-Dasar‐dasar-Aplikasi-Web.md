@@ -128,10 +128,10 @@ INSERT INTO users (username, email, password) VALUES
 
 ## C. View Source dalam Analisis Aplikasi Web
 
-### 📝 Pengertian View Source
+### Pengertian View Source
 **View Source** adalah fitur pada browser yang memungkinkan pengguna melihat kode sumber HTML dari suatu halaman web. Dengan fitur ini, kita dapat memahami struktur dan elemen yang digunakan dalam pengembangan web.
 
-### 🔍 Cara Menggunakan View Source
+### Cara Menggunakan View Source
 Setiap browser memiliki cara berbeda untuk melihat kode sumber suatu halaman:
 
 #### **Google Chrome / Firefox / Edge**
@@ -142,16 +142,16 @@ Setiap browser memiliki cara berbeda untuk melihat kode sumber suatu halaman:
 - Aktifkan **Show Develop Menu** di **Preferences**
 - Klik **Develop** → **Show Page Source**
 
-### 📌 Informasi yang Bisa Diperoleh dari View Source
+### Informasi yang Bisa Diperoleh dari View Source
 - **Struktur HTML halaman**
 - **Tag meta** (deskripsi, keyword, charset, dll.)
 - **URL file eksternal** (CSS, JavaScript, API, dll.)
 - **Komentar dalam kode** yang mungkin mengandung informasi penting
 - **Hidden form fields** yang bisa menjadi titik eksploitasi dalam bug hunting
 
-### 🚀 Contoh Penggunaan View Source dalam Analisis Keamanan
+### Contoh Penggunaan View Source dalam Analisis Keamanan
 
-#### 🔹 Menemukan Informasi Sensitif
+#### Menemukan Informasi Sensitif
 ```html
 <!-- TODO: Hapus API Key sebelum deploy -->
 <script>
@@ -172,10 +172,7 @@ Setiap browser memiliki cara berbeda untuk melihat kode sumber suatu halaman:
 ```
 🎯 **Flag:** `FLAG{PRIVILEGE_ESCALATION}`
 
-### ⚠️ Keterbatasan View Source
+### Keterbatasan View Source
 - ❌ Tidak menampilkan **kode backend** seperti PHP, Python, atau Node.js
 - ❌ Tidak menampilkan **hasil JavaScript yang sudah dimanipulasi di runtime** (gunakan Developer Tools untuk ini)
 - ❌ Tidak bisa melihat **request & response HTTP secara real-time**
-
-### 🎯 Kesimpulan
-Dengan memahami **View Source**, kita bisa belajar lebih banyak tentang bagaimana sebuah web bekerja, sekaligus mengidentifikasi potensi celah keamanan dalam aplikasi web. 🚀
